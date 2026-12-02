@@ -11,7 +11,8 @@ Generate images, edit selected areas, and create control maps in Codex. Powered 
 Supports Windows x64 and Apple Silicon Macs. In the Codex desktop app on your computer, open the project you want to use for your images, start a new chat, and send this message.
 
 ```text
-Please install OpenGlow Studio for me. Read INSTALL.md in https://github.com/Whisper-VII/openglow-studio, choose the version for this computer, complete the installation, and check the result. Let me know if I need to do anything.
+Please follow this guide to install OpenGlow Studio, then open it in Codex.
+https://github.com/Whisper-VII/openglow-studio/blob/main/INSTALL.md
 ```
 
 After installation, restart Codex if prompted. Start a new chat in your working project, open **OpenGlow Studio**, and click **Enter Studio**. Image generation requires an internet connection, ImageGen access, and available quota.
