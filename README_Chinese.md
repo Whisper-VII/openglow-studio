@@ -11,7 +11,8 @@
 支持 Windows x64 和 Apple 芯片 Mac。请在本机桌面版 Codex 中打开准备用来作图的项目，新建聊天，发送下面这句话。
 
 ```text
-请帮我安装 OpenGlow Studio。请读取 https://github.com/Whisper-VII/openglow-studio 仓库中的 INSTALL_Chinese.md，选择适合这台电脑的版本，完成安装并检查结果。需要我操作时请告诉我。
+请按这份指南帮我安装 OpenGlow Studio，装好后在 Codex 里打开它。
+https://github.com/Whisper-VII/openglow-studio/blob/main/INSTALL_Chinese.md
 ```
 
 安装成功后，如有提示，请重新打开 Codex。在工作项目中新建聊天，打开 **OpenGlow Studio**，点击 **Enter Studio** 即可开始。生成图片需要联网，并有可用的 ImageGen 权限和额度。
